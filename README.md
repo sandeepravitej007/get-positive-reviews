@@ -99,3 +99,6 @@ END;
 - Oracle Database 12c or later
 - User must have `EXECUTE` privilege on `GET_POSITIVE_REVIEWS`
 - `PRODUCT_REVIEWS` view must be accessible to the connected schema
+
+
+****Added new line ****
